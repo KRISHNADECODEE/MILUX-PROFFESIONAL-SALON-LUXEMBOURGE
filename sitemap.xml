@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Plan du site (Sitemap) — Milux Beauté (Esch-sur-Alzette, Luxembourg) -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <url>
+    <loc>https://miluxbeaute.lu/</loc>
+    <lastmod>2026-07-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+
+    <image:image>
+      <image:loc>https://miluxbeaute.lu/hero-braids.jpg</image:loc>
+      <image:title>Boho braids blondes réalisées chez Milux Beauté</image:title>
+      <image:caption>Tresses boho blondes avec perles dorées — salon de coiffure afro Milux Beauté, Esch-sur-Alzette</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://miluxbeaute.lu/tresses-braids.jpg</image:loc>
+      <image:title>Knotless box braids miel et noires</image:title>
+      <image:caption>Tresses knotless miel avec pointes bouclées — Milux Beauté, Esch-sur-Alzette</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://miluxbeaute.lu/extensions-hair.jpg</image:loc>
+      <image:title>Pose d'extensions capillaires kératine</image:title>
+      <image:caption>Extensions capillaires à la kératine, mèches blondes ondulées — Milux Beauté</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://miluxbeaute.lu/coupe-brushing.jpg</image:loc>
+      <image:title>Coupe dégradée et brushing</image:title>
+      <image:caption>Coupe dégradée et brushing sur cheveux longs balayage — Milux Beauté</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://miluxbeaute.lu/coiffure-mariee.jpg</image:loc>
+      <image:title>Coiffure de mariée tressée</image:title>
+      <image:caption>Demi-chignon tressé de mariée avec bijou de tête à perles — Milux Beauté</image:caption>
+    </image:image>
+  </url>
+
+</urlset>
